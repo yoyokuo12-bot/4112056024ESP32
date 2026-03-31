@@ -1,0 +1,6 @@
+aiot_venv/
+__pycache__/
+*.pyc
+*.pyo
+aiotdb.db
+.env
